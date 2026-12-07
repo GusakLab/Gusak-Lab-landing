@@ -64,6 +64,7 @@ export const POLICIES: Record<Locale, Policy> = {
         body: [
           "The game shows ads from Google AdMob: banners, ads between puzzles, and rewarded ads you choose to watch. The \"No Ads\" purchase removes the ads that you did not choose to watch.",
           "To show and measure ads and to prevent fraud, AdMob may collect your device's advertising identifier (IDFA on iOS, the Android Advertising ID), IP address, device information and how you interact with ads.",
+          "In the European Economic Area, the United Kingdom and Switzerland the game shows Google's consent form at the first launch, and no ads are requested before you answer it. Ads are personalised only if you agree; otherwise AdMob shows non-personalised ads. You can change your choice at any time in the game's Settings > Privacy settings.",
           "On iOS the game asks for permission to track with Apple's prompt; ads are personalised only if you allow it. You can change this in Settings > Privacy & Security > Tracking. On Android you can reset or delete your advertising ID and limit personalised ads in Settings > Google > Ads.",
           `How Google uses information from apps that use its services: ${PARTNERS}`,
         ],
@@ -152,6 +153,7 @@ export const POLICIES: Record<Locale, Policy> = {
         body: [
           "Гра показує рекламу Google AdMob: банери, рекламу між головоломками та рекламу з винагородою, яку ви вирішуєте переглянути самі. Покупка «No Ads» прибирає рекламу, яку ви не обирали.",
           "Щоб показувати й вимірювати рекламу та запобігати шахрайству, AdMob може збирати рекламний ідентифікатор пристрою (IDFA на iOS, Android Advertising ID), IP-адресу, дані про пристрій і про вашу взаємодію з рекламою.",
+          "У Європейській економічній зоні, Великій Британії та Швейцарії під час першого запуску гра показує форму згоди Google, і жодна реклама не запитується, доки ви не відповісте. Персоналізована реклама показується лише якщо ви погодилися; інакше AdMob показує неперсоналізовану. Змінити вибір можна будь-коли в Налаштуваннях гри > Налаштування приватності.",
           "На iOS гра запитує дозвіл на стеження через запит Apple; реклама персоналізується лише якщо ви дозволили. Змінити це можна в Параметри > Приватність і безпека > Відстежування. На Android рекламний ідентифікатор можна скинути чи видалити й обмежити персоналізовану рекламу в Налаштування > Google > Реклама.",
           `Як Google використовує дані із застосунків, що користуються його сервісами: ${PARTNERS}`,
         ],
@@ -240,6 +242,7 @@ export const POLICIES: Record<Locale, Policy> = {
         body: [
           "Das Spiel zeigt Werbung von Google AdMob: Banner, Werbung zwischen Puzzles und Videos mit Belohnung, die Sie freiwillig ansehen. Der Kauf „No Ads“ entfernt die Werbung, die Sie nicht selbst gewählt haben.",
           "Um Werbung anzuzeigen und zu messen und Betrug zu verhindern, kann AdMob die Werbe-ID Ihres Geräts (IDFA unter iOS, die Android-Werbe-ID), IP-Adresse, Geräteinformationen und Ihre Interaktionen mit Werbung erfassen.",
+          "Im Europäischen Wirtschaftsraum, im Vereinigten Königreich und in der Schweiz zeigt das Spiel beim ersten Start das Einwilligungsformular von Google, und vor Ihrer Antwort wird keine Werbung angefordert. Personalisierte Werbung gibt es nur, wenn Sie zustimmen; andernfalls zeigt AdMob nicht personalisierte Werbung. Ihre Wahl können Sie jederzeit in den Einstellungen des Spiels > Datenschutzeinstellungen ändern.",
           "Unter iOS fragt das Spiel mit Apples Abfrage um Erlaubnis für das Tracking; personalisierte Werbung gibt es nur, wenn Sie zustimmen. Ändern können Sie dies unter Einstellungen > Datenschutz & Sicherheit > Tracking. Unter Android können Sie Ihre Werbe-ID zurücksetzen oder löschen und personalisierte Werbung unter Einstellungen > Google > Werbung einschränken.",
           `Wie Google Informationen aus Apps verwendet, die seine Dienste nutzen: ${PARTNERS}`,
         ],
@@ -328,6 +331,7 @@ export const POLICIES: Record<Locale, Policy> = {
         body: [
           "El juego muestra anuncios de Google AdMob: banners, anuncios entre puzles y anuncios con recompensa que decides ver. La compra «No Ads» elimina los anuncios que no has elegido ver.",
           "Para mostrar y medir anuncios y evitar fraudes, AdMob puede recopilar el identificador de publicidad de tu dispositivo (IDFA en iOS, el ID de publicidad de Android), la dirección IP, información del dispositivo y cómo interactúas con los anuncios.",
+          "En el Espacio Económico Europeo, el Reino Unido y Suiza, el juego muestra el formulario de consentimiento de Google en el primer inicio y no se solicita ningún anuncio antes de que respondas. Los anuncios solo se personalizan si aceptas; de lo contrario, AdMob muestra anuncios no personalizados. Puedes cambiar tu elección en cualquier momento en Ajustes del juego > Ajustes de privacidad.",
           "En iOS el juego pide permiso de seguimiento con el aviso de Apple; los anuncios solo se personalizan si lo permites. Puedes cambiarlo en Ajustes > Privacidad y seguridad > Rastreo. En Android puedes restablecer o eliminar tu ID de publicidad y limitar los anuncios personalizados en Ajustes > Google > Anuncios.",
           `Cómo usa Google la información de las apps que utilizan sus servicios: ${PARTNERS}`,
         ],
@@ -416,6 +420,7 @@ export const POLICIES: Record<Locale, Policy> = {
         body: [
           "Le jeu affiche des publicités Google AdMob : bannières, publicités entre les puzzles et publicités avec récompense que vous choisissez de regarder. L’achat « No Ads » supprime les publicités que vous n’avez pas choisi de regarder.",
           "Pour afficher et mesurer les publicités et prévenir la fraude, AdMob peut collecter l’identifiant publicitaire de votre appareil (IDFA sur iOS, l’identifiant publicitaire Android), l’adresse IP, des informations sur l’appareil et vos interactions avec les publicités.",
+          "Dans l’Espace économique européen, au Royaume-Uni et en Suisse, le jeu affiche le formulaire de consentement de Google au premier lancement, et aucune publicité n’est demandée avant votre réponse. Les publicités ne sont personnalisées que si vous acceptez ; sinon, AdMob affiche des publicités non personnalisées. Vous pouvez modifier votre choix à tout moment dans Réglages du jeu > Paramètres de confidentialité.",
           "Sur iOS, le jeu demande l’autorisation de suivi via la fenêtre d’Apple ; les publicités ne sont personnalisées que si vous l’autorisez. Vous pouvez le modifier dans Réglages > Confidentialité et sécurité > Suivi. Sur Android, vous pouvez réinitialiser ou supprimer votre identifiant publicitaire et limiter les publicités personnalisées dans Paramètres > Google > Annonces.",
           `Comment Google utilise les informations des applications qui utilisent ses services : ${PARTNERS}`,
         ],
@@ -504,6 +509,7 @@ export const POLICIES: Record<Locale, Policy> = {
         body: [
           "Het spel toont advertenties van Google AdMob: banners, advertenties tussen puzzels en advertenties met beloning die je zelf kiest te bekijken. De aankoop \"No Ads\" verwijdert de advertenties die je niet zelf hebt gekozen.",
           "Om advertenties te tonen en te meten en fraude te voorkomen, kan AdMob de advertentie-ID van je apparaat (IDFA op iOS, de Android-advertentie-ID), je IP-adres, apparaatgegevens en je interactie met advertenties verzamelen.",
+          "In de Europese Economische Ruimte, het Verenigd Koninkrijk en Zwitserland toont het spel bij de eerste start het toestemmingsformulier van Google, en er worden geen advertenties opgevraagd voordat je antwoordt. Advertenties worden alleen gepersonaliseerd als je akkoord gaat; anders toont AdMob niet-gepersonaliseerde advertenties. Je kunt je keuze altijd wijzigen via Instellingen van het spel > Privacyinstellingen.",
           "Op iOS vraagt het spel via de melding van Apple toestemming om te volgen; advertenties worden alleen gepersonaliseerd als je dat toestaat. Je kunt dit wijzigen via Instellingen > Privacy en beveiliging > Tracking. Op Android kun je je advertentie-ID resetten of verwijderen en gepersonaliseerde advertenties beperken via Instellingen > Google > Advertenties.",
           `Hoe Google informatie gebruikt van apps die zijn diensten gebruiken: ${PARTNERS}`,
         ],
@@ -592,6 +598,7 @@ export const POLICIES: Record<Locale, Policy> = {
         body: [
           "O jogo mostra anúncios do Google AdMob: banners, anúncios entre puzzles e anúncios com recompensa que escolhe ver. A compra «No Ads» remove os anúncios que não escolheu ver.",
           "Para mostrar e medir anúncios e prevenir fraudes, o AdMob pode recolher o identificador de publicidade do seu dispositivo (IDFA no iOS, o ID de publicidade do Android), o endereço IP, informações do dispositivo e a forma como interage com os anúncios.",
+          "No Espaço Económico Europeu, no Reino Unido e na Suíça, o jogo mostra o formulário de consentimento da Google no primeiro arranque, e nenhum anúncio é pedido antes de responder. Os anúncios só são personalizados se concordar; caso contrário, o AdMob mostra anúncios não personalizados. Pode alterar a sua escolha a qualquer momento em Definições do jogo > Definições de privacidade.",
           "No iOS, o jogo pede autorização de rastreamento através do aviso da Apple; os anúncios só são personalizados se o permitir. Pode alterar isto em Definições > Privacidade e segurança > Rastreamento. No Android, pode repor ou eliminar o seu ID de publicidade e limitar os anúncios personalizados em Definições > Google > Anúncios.",
           `Como a Google usa informações de apps que utilizam os seus serviços: ${PARTNERS}`,
         ],
