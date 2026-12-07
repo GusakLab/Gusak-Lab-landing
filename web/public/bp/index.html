@@ -9,8 +9,8 @@
         iPhone/iPad -> App Store, Android -> Google Play, desktop -> this page with both buttons.
         Add ?utm_source=youtube&utm_campaign=... : it is logged in Google Analytics and passed on
         to Google Play as the install referrer.
-        APP_STORE_ID: the app's Apple ID (App Store Connect > App Information > Apple ID). While it is
-        empty (the game is not in the App Store yet), iPhones stay on this page and see Google Play only.
+        APP_STORE_ID: the app's Apple ID (App Store Connect > App Information > Apple ID). Emptied,
+        iPhones stay on this page and see Google Play only.
     -->
 
     <!-- Open Graph for social sharing -->
@@ -23,7 +23,7 @@
     <meta name="twitter:card" content="summary_large_image">
 
     <script>
-        var APP_STORE_ID = "";
+        var APP_STORE_ID = "6839747968";
         var PACKAGE = "com.gusaklab.bombpuzzle";
 
         var params = new URLSearchParams(window.location.search);
