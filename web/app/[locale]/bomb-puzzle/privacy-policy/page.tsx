@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import PolicyView, { type Policy as BasePolicy, type PolicySection as Section } from "../../../components/PolicyView";
 
 // Privacy policy of Bomb Puzzle (iOS and Android). Linked from App Store Connect and Google Play:
 //   https://gusaklab.com/en-US/bomb-puzzle/privacy-policy/
@@ -9,15 +10,7 @@ const LOCALES = ["en-US", "uk"] as const;
 
 type Locale = (typeof LOCALES)[number];
 
-type Section = {
-  title: string;
-  body: string[];
-};
-
-type Policy = {
-  pageTitle: string;
-  lastUpdatedLabel: string;
-  lastUpdatedValue: string;
+type Policy = BasePolicy & {
   otherLanguage: { label: string; href: string };
   sections: Section[];
 };
@@ -219,51 +212,7 @@ export function generateMetadata({ params }: { params: { locale: string } }): Me
   return { title: policyFor(params.locale).pageTitle };
 }
 
-// Plain links in the text become clickable.
-function Paragraph({ text }: { text: string }) {
-  const parts = text.split(/(https:\/\/\S+)/);
-  return (
-    <p>
-      {parts.map((part, i) =>
-        part.startsWith("https://") ? (
-          <a key={i} href={part} className="text-primary hover:underline break-all" rel="noopener noreferrer">
-            {part}
-          </a>
-        ) : (
-          part
-        )
-      )}
-    </p>
-  );
-}
-
 export default function BombPuzzlePrivacyPolicyPage({ params }: { params: { locale: string } }) {
   const policy = policyFor(params.locale);
-
-  return (
-    <main className="min-h-screen bg-background">
-      <div className="max-w-3xl mx-auto px-4 py-16">
-        <a href={policy.otherLanguage.href} className="text-gray-400 hover:text-primary transition-colors text-sm">
-          {policy.otherLanguage.label}
-        </a>
-        <h1 className="text-3xl md:text-4xl font-bold mt-4 mb-3">{policy.pageTitle}</h1>
-        <p className="text-gray-500 mb-10">
-          {policy.lastUpdatedLabel} {policy.lastUpdatedValue}
-        </p>
-
-        <div className="space-y-10">
-          {policy.sections.map((section) => (
-            <section key={section.title}>
-              <h2 className="text-xl md:text-2xl font-semibold mb-3">{section.title}</h2>
-              <div className="space-y-3 text-gray-400 leading-relaxed">
-                {section.body.map((p, idx) => (
-                  <Paragraph key={idx} text={p} />
-                ))}
-              </div>
-            </section>
-          ))}
-        </div>
-      </div>
-    </main>
-  );
+  return <PolicyView policy={policy} languages={[policy.otherLanguage]} />;
 }

@@ -3,7 +3,7 @@
 import { motion, useAnimationFrame } from "framer-motion";
 import Image from "next/image";
 import { Mail, Apple, Play, Gamepad2, Sparkles, Users } from "lucide-react";
-import { STORE_LINKS, BOMB_PUZZLE_LINKS } from "./config/store-links";
+import { STORE_LINKS, BOMB_PUZZLE_LINKS, PUZZLE_SCROLL_PRIVACY } from "./config/store-links";
 import { useRef, useState, useEffect } from "react";
 import { analytics } from "./components/GoogleAnalytics";
 
@@ -326,7 +326,7 @@ export default function Home() {
                 <Gamepad2 className="w-16 h-16 text-white" />
               </div>
               <div className="flex-1 text-center md:text-left">
-                <h3 className="text-2xl font-bold mb-2">PuzzleScroll</h3>
+                <h3 className="text-2xl font-bold mb-2">The Puzzle Scroll</h3>
                 <p className="text-gray-500 mb-6">
                   A unique puzzle experience that challenges your mind with
                   innovative mechanics and beautiful visuals.
@@ -349,6 +349,12 @@ export default function Home() {
                     Google Play
                   </a>
                 </div>
+                <a
+                  href={PUZZLE_SCROLL_PRIVACY}
+                  className="inline-block mt-4 text-sm text-gray-500 hover:text-primary transition-colors"
+                >
+                  Privacy Policy
+                </a>
               </div>
             </div>
           </motion.div>
@@ -447,7 +453,7 @@ export default function Home() {
                   viewport={{ once: true }}
                   transition={{ delay: 0.3 }}
                 >
-                  <h3 className="text-2xl font-bold mb-2" style={{ color: '#8BC34A' }}>Elder Puzzle Scroll</h3>
+                  <h3 className="text-2xl font-bold mb-2" style={{ color: '#8BC34A' }}>The Puzzle Scroll</h3>
                   <p className="text-gray-400 mb-6">Solve puzzles, challenge your mind</p>
                   <a
                     href="/playable/"
@@ -473,10 +479,10 @@ export default function Home() {
           </p>
           <div className="mt-4">
             <a
-              href="/en-US/privacy-policy/"
+              href={PUZZLE_SCROLL_PRIVACY}
               className="text-gray-400 hover:text-primary transition-colors"
             >
-              Privacy Policy
+              The Puzzle Scroll Privacy Policy
             </a>
             <span className="text-gray-700 mx-3">·</span>
             <a
