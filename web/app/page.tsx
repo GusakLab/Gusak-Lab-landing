@@ -362,14 +362,14 @@ export default function Home() {
             <div className="flex flex-col md:flex-row items-center gap-8">
               <Image
                 src="/images/bp-icon.png"
-                alt="Bomb Puzzle"
+                alt="Bomb Puzzle: Ashlands"
                 width={128}
                 height={128}
                 className="w-32 h-32 rounded-3xl"
                 style={{ imageRendering: "pixelated" }}
               />
               <div className="flex-1 text-center md:text-left">
-                <h3 className="text-2xl font-bold mb-2">Bomb Puzzle</h3>
+                <h3 className="text-2xl font-bold mb-2">Bomb Puzzle: Ashlands</h3>
                 <p className="text-gray-500 mb-6">
                   A turn-based puzzle game about bombs, timing and careful steps:
                   plan each blast, escape the fire and earn three stars in 50 levels.

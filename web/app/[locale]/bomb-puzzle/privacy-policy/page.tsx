@@ -24,7 +24,7 @@ type Policy = {
 
 const POLICIES: Record<Locale, Policy> = {
   "en-US": {
-    pageTitle: "Privacy Policy for Bomb Puzzle",
+    pageTitle: "Privacy Policy for Bomb Puzzle: Ashlands",
     lastUpdatedLabel: "Last Updated:",
     lastUpdatedValue: "December 7, 2026",
     otherLanguage: { label: "Українською", href: "/uk/bomb-puzzle/privacy-policy/" },
@@ -32,7 +32,7 @@ const POLICIES: Record<Locale, Policy> = {
       {
         title: "1. Who We Are",
         body: [
-          "Bomb Puzzle is a turn-based puzzle game for iOS and Android made by GUSAK LAB LLC (\"we\", \"us\"). This Privacy Policy explains what information the game collects, why, and what choices you have.",
+          "Bomb Puzzle: Ashlands (Bomb Puzzle on Google Play) is a turn-based puzzle game for iOS and Android made by GUSAK LAB LLC (\"we\", \"us\"). This Privacy Policy explains what information the game collects, why, and what choices you have.",
         ],
       },
       {
@@ -95,7 +95,7 @@ const POLICIES: Record<Locale, Policy> = {
       {
         title: "10. Children",
         body: [
-          "Bomb Puzzle is made for a general audience and is not directed at children under 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided us with such information, contact us and we will delete it.",
+          "The game is made for a general audience and is not directed at children under 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided us with such information, contact us and we will delete it.",
         ],
       },
       {
@@ -114,7 +114,7 @@ const POLICIES: Record<Locale, Policy> = {
     ],
   },
   uk: {
-    pageTitle: "Політика конфіденційності Bomb Puzzle",
+    pageTitle: "Політика конфіденційності Bomb Puzzle: Попелища",
     lastUpdatedLabel: "Оновлено:",
     lastUpdatedValue: "7 грудня 2026 р.",
     otherLanguage: { label: "In English", href: "/en-US/bomb-puzzle/privacy-policy/" },
@@ -122,7 +122,7 @@ const POLICIES: Record<Locale, Policy> = {
       {
         title: "1. Хто ми",
         body: [
-          "Bomb Puzzle — покрокова гра-головоломка для iOS і Android від GUSAK LAB LLC («ми»). Ця політика пояснює, які дані збирає гра, навіщо, і що ви можете вибрати.",
+          "Bomb Puzzle: Попелища (в App Store англійською — Bomb Puzzle: Ashlands, у Google Play — Bomb Puzzle) — покрокова гра-головоломка для iOS і Android від GUSAK LAB LLC («ми»). Ця політика пояснює, які дані збирає гра, навіщо, і що ви можете вибрати.",
         ],
       },
       {
@@ -185,7 +185,7 @@ const POLICIES: Record<Locale, Policy> = {
       {
         title: "10. Діти",
         body: [
-          "Bomb Puzzle створено для широкої аудиторії, гра не орієнтована на дітей до 13 років. Ми свідомо не збираємо особисті дані дітей до 13 років. Якщо ви вважаєте, що дитина надала нам такі дані, напишіть нам, і ми їх видалимо.",
+          "Гру створено для широкої аудиторії, гра не орієнтована на дітей до 13 років. Ми свідомо не збираємо особисті дані дітей до 13 років. Якщо ви вважаєте, що дитина надала нам такі дані, напишіть нам, і ми їх видалимо.",
         ],
       },
       {
