@@ -3,7 +3,7 @@
 import { motion, useAnimationFrame } from "framer-motion";
 import Image from "next/image";
 import { Mail, Apple, Play, Gamepad2, Sparkles, Users } from "lucide-react";
-import { STORE_LINKS } from "./config/store-links";
+import { STORE_LINKS, BOMB_PUZZLE_LINKS } from "./config/store-links";
 import { useRef, useState, useEffect } from "react";
 import { analytics } from "./components/GoogleAnalytics";
 
@@ -352,6 +352,57 @@ export default function Home() {
               </div>
             </div>
           </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="bg-surface-light p-8 md:p-12 rounded-3xl border border-gray-800 mt-8"
+          >
+            <div className="flex flex-col md:flex-row items-center gap-8">
+              <Image
+                src="/images/bp-icon.png"
+                alt="Bomb Puzzle"
+                width={128}
+                height={128}
+                className="w-32 h-32 rounded-3xl"
+                style={{ imageRendering: "pixelated" }}
+              />
+              <div className="flex-1 text-center md:text-left">
+                <h3 className="text-2xl font-bold mb-2">Bomb Puzzle</h3>
+                <p className="text-gray-500 mb-6">
+                  A turn-based puzzle game about bombs, timing and careful steps:
+                  plan each blast, escape the fire and earn three stars in 50 levels.
+                </p>
+                <div className="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                  {BOMB_PUZZLE_LINKS.appStore && (
+                    <a
+                      href={BOMB_PUZZLE_LINKS.appStore}
+                      onClick={() => analytics.trackStoreClick("app_store")}
+                      className="flex items-center justify-center gap-2 bg-white text-black px-6 py-3 rounded-xl font-medium hover:bg-gray-200 transition-colors"
+                    >
+                      <Apple className="w-5 h-5" />
+                      App Store
+                    </a>
+                  )}
+                  <a
+                    href={BOMB_PUZZLE_LINKS.googlePlay}
+                    onClick={() => analytics.trackStoreClick("google_play")}
+                    className="flex items-center justify-center gap-2 bg-primary text-white px-6 py-3 rounded-xl font-medium hover:bg-primary-dark transition-colors"
+                  >
+                    <Play className="w-5 h-5" />
+                    Google Play
+                  </a>
+                </div>
+                <a
+                  href={BOMB_PUZZLE_LINKS.privacyPolicy}
+                  className="inline-block mt-4 text-sm text-gray-500 hover:text-primary transition-colors"
+                >
+                  Privacy Policy
+                </a>
+              </div>
+            </div>
+          </motion.div>
         </div>
       </section>
 
@@ -426,6 +477,13 @@ export default function Home() {
               className="text-gray-400 hover:text-primary transition-colors"
             >
               Privacy Policy
+            </a>
+            <span className="text-gray-700 mx-3">·</span>
+            <a
+              href={BOMB_PUZZLE_LINKS.privacyPolicy}
+              className="text-gray-400 hover:text-primary transition-colors"
+            >
+              Bomb Puzzle Privacy Policy
             </a>
           </div>
         </div>

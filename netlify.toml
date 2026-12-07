@@ -44,6 +44,17 @@
   to = "/ep/index.html"
   status = 200
 
+# Bomb Puzzle store link: https://gusaklab.com/bp -> App Store / Google Play
+[[redirects]]
+  from = "/bp"
+  to = "/bp/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/bp/*"
+  to = "/bp/index.html"
+  status = 200
+
 [[redirects]]
   from = "/*"
   to = "/index.html"
