@@ -1,0 +1,318 @@
+/* A project's page: the top in the project's own colors, and the gallery with its full-screen viewer */
+
+.project-top {
+  position: relative;
+  color: #fff;
+  background:
+    radial-gradient(46rem 34rem at 78% 58%, rgb(var(--glow) / 0.42), transparent 72%),
+    linear-gradient(115deg, var(--from), var(--to));
+}
+.project-backdrop {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+.project-backdrop img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.6;
+  filter: blur(2.5rem) saturate(1.3);
+  transform: scale(1.25);
+}
+/* A shade below the text */
+.project-backdrop::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, var(--from) 30%, transparent 130%);
+}
+.project-light {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  background: radial-gradient(26rem circle at var(--x, 50%) var(--y, 50%), rgb(var(--glow) / 0.34), transparent 72%);
+  transition: opacity 0.5s;
+}
+.project-intro {
+  display: grid;
+  gap: 2.5rem;
+  padding: 3rem 0 calc(var(--sheet) + 2.5rem);
+}
+.project-name {
+  align-self: center;
+  position: relative;
+  z-index: 1;
+}
+
+/* Three phones like a hand of cards. They stand behind the edge of the next block. */
+.art-phones {
+  --w: min(42vw, 12rem);
+  position: relative;
+  height: calc(var(--w) * 1.75);
+  margin-bottom: calc(var(--sheet) * -1 - 2.5rem);
+}
+.art-phones .phone {
+  position: absolute;
+  top: calc(var(--w) * 0.22);
+  left: calc(50% - var(--w) / 2);
+  translate: calc(var(--w) * -0.72) 0;
+  rotate: -8deg;
+}
+.art-phones .phone:nth-child(2) {
+  z-index: 1;
+  top: 0;
+  translate: none;
+  rotate: none;
+}
+.art-phones .phone:nth-child(3) {
+  translate: calc(var(--w) * 0.72) 0;
+  rotate: 8deg;
+}
+.art-watch {
+  width: min(70vw, 22rem);
+  margin: 0 auto;
+}
+.art-wide {
+  overflow: hidden;
+  border-radius: 1.5rem;
+  box-shadow:
+    0 0 0 1px rgb(255 255 255 / 0.2),
+    0 2.5rem 5rem -2rem rgb(0 0 0 / 0.75);
+}
+.art-wide img {
+  width: 100%;
+  height: auto;
+}
+
+.gallery {
+  margin-top: 2rem;
+}
+.gallery-link {
+  display: block;
+}
+.gallery-link .phone,
+.gallery-link .watch,
+.gallery-link .gallery-wide {
+  /* a short shadow, so that it does not fall on the text below */
+  box-shadow:
+    inset 0 0 0 1px rgb(255 255 255 / 0.16),
+    0 1rem 1.5rem -1.25rem rgb(6 12 24 / 0.7);
+  transition:
+    translate 0.4s cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 0.4s;
+}
+/* A row of phones to push sideways, as wide as the window */
+.gallery-phone {
+  --w: min(58vw, 15rem);
+  --side: max(1.25rem, (100vw - 72rem) / 2 + 2rem);
+  display: flex;
+  gap: 1.75rem;
+  margin-inline: calc(50% - 50vw);
+  padding: 0.75rem var(--side) 1.25rem;
+  overflow-x: auto;
+  scroll-padding-inline: var(--side);
+  scroll-snap-type: x proximity;
+  scrollbar-width: thin;
+  scrollbar-color: rgb(var(--ink) / 0.25) transparent;
+}
+.gallery-phone > li {
+  flex: none;
+  width: var(--w);
+  scroll-snap-align: start;
+}
+ul.gallery-wide {
+  display: grid;
+  gap: 2rem;
+}
+div.gallery-wide {
+  overflow: hidden;
+  border-radius: 1.25rem;
+}
+div.gallery-wide img {
+  width: 100%;
+  height: auto;
+}
+.gallery-dial {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+.gallery-dial > li:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+  width: calc(50% - 1rem);
+  margin: 0 auto;
+}
+.gallery-dial figcaption {
+  text-align: center;
+}
+
+@media (min-width: 640px) {
+  .gallery-dial {
+    grid-template-columns: repeat(5, 1fr);
+  }
+  .gallery-dial > li:last-child:nth-child(odd) {
+    grid-column: auto;
+    width: auto;
+  }
+}
+
+@media (min-width: 768px) {
+  ul.gallery-wide {
+    grid-template-columns: 1fr 1fr;
+  }
+  /* An odd number of pictures: the first one takes a whole row, so that none is left alone */
+  ul.gallery-wide > li:first-child:nth-last-child(odd) {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 900px) {
+  .project-intro {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
+    align-items: center;
+    padding: 3rem 0 calc(var(--sheet) + 4rem);
+    min-height: 35rem;
+  }
+  .project-backdrop::after {
+    background: linear-gradient(100deg, var(--from) 18%, transparent 88%);
+  }
+  .art-phones {
+    --w: clamp(11rem, 17vw, 15rem);
+    align-self: end;
+    margin-bottom: calc(var(--sheet) * -1 - 4rem);
+  }
+}
+
+@media (hover: hover) {
+  .project-top:hover .project-light {
+    opacity: 1;
+  }
+  .gallery-link:hover .phone,
+  .gallery-link:hover .watch,
+  .gallery-link:hover .gallery-wide {
+    translate: 0 -0.5rem;
+    box-shadow:
+      0 0 0 2px rgb(var(--glow)),
+      0 1.5rem 3rem -1rem rgb(var(--glow) / 0.75);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .art-phones .phone {
+    animation: deal 0.9s cubic-bezier(0.16, 1, 0.3, 1) backwards;
+  }
+  .art-watch,
+  .art-wide,
+  .project-name {
+    animation: come-up 0.9s cubic-bezier(0.16, 1, 0.3, 1) backwards;
+  }
+  .viewer[open] {
+    animation: come-up 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+}
+@keyframes deal {
+  from {
+    translate: 0 4rem;
+    rotate: 0deg;
+    opacity: 0;
+  }
+}
+@keyframes come-up {
+  from {
+    opacity: 0;
+    transform: translateY(1.5rem);
+  }
+}
+
+/* The screenshots over the whole window */
+.viewer {
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  background: rgb(6 11 21 / 0.96);
+  color: #fff;
+}
+.viewer-strip {
+  display: flex;
+  height: 100%;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+.viewer-strip::-webkit-scrollbar {
+  display: none;
+}
+.viewer-strip:focus-visible {
+  outline-offset: -3px;
+}
+.viewer-strip > li {
+  display: grid;
+  flex: 0 0 100%;
+  place-items: center;
+  padding: 4.5rem 1rem 1rem; /* clear of the buttons */
+  scroll-snap-align: center;
+  scroll-snap-stop: always;
+}
+.viewer figure {
+  display: grid;
+  justify-items: center;
+  gap: 1rem;
+}
+.viewer figcaption {
+  max-width: 26ch;
+  min-height: 3rem;
+  text-align: center;
+}
+.viewer figure img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: calc(100vh - 9.5rem);
+  max-height: calc(100dvh - 9.5rem);
+  border-radius: 0.75rem;
+}
+.viewer-phone figure img {
+  border-radius: 1.75rem;
+}
+.viewer-dial figure img {
+  border-radius: 50%;
+}
+.viewer-button {
+  position: absolute;
+  z-index: 1;
+  display: grid;
+  width: 3rem;
+  height: 3rem;
+  place-items: center;
+  border-radius: 50%;
+  background: rgb(38 52 78 / 0.9);
+  transition: background-color 0.2s;
+}
+.viewer-button:hover {
+  background: rgb(70 92 130);
+}
+.viewer-side {
+  bottom: 1rem;
+}
+@media (min-width: 768px) {
+  .viewer-strip > li {
+    padding: 1rem 5rem;
+  }
+  .viewer figcaption {
+    max-width: none;
+    min-height: 0;
+  }
+  .viewer figure img {
+    max-height: calc(100vh - 6rem);
+  }
+  .viewer-side {
+    top: calc(50% - 1.5rem);
+  }
+}

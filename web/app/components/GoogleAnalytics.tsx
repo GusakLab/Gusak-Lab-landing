@@ -56,10 +56,10 @@ export const analytics = {
   },
 
   // Track store button clicks
-  trackStoreClick: (store: "app_store" | "google_play") => {
+  trackStoreClick: (store: "app_store" | "google_play", itemName: string) => {
     trackEvent("store_click", {
       store_type: store,
-      item_name: "Elder Puzzle Scroll",
+      item_name: itemName,
     });
   },
 
