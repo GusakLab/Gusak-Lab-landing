@@ -19,7 +19,7 @@ const POLICIES: Record<Locale, Policy> = {
   "en-US": {
     pageTitle: "Privacy Policy for Bomb Puzzle: Ashlands",
     lastUpdatedLabel: "Last Updated:",
-    lastUpdatedValue: "December 7, 2026",
+    lastUpdatedValue: "December 30, 2026",
     otherLanguage: { label: "Українською", href: "/uk/bomb-puzzle/privacy-policy/" },
     sections: [
       {
@@ -101,7 +101,7 @@ const POLICIES: Record<Locale, Policy> = {
         title: "12. Contact Us",
         body: [
           "GUSAK LAB LLC",
-          "Email: gusak.lab@gmail.com",
+          "Email: contacts@gusaklab.com",
         ],
       },
     ],
@@ -109,7 +109,7 @@ const POLICIES: Record<Locale, Policy> = {
   uk: {
     pageTitle: "Політика конфіденційності Bomb Puzzle: Попелища",
     lastUpdatedLabel: "Оновлено:",
-    lastUpdatedValue: "7 грудня 2026 р.",
+    lastUpdatedValue: "30 грудня 2026 р.",
     otherLanguage: { label: "In English", href: "/en-US/bomb-puzzle/privacy-policy/" },
     sections: [
       {
@@ -191,7 +191,7 @@ const POLICIES: Record<Locale, Policy> = {
         title: "12. Зв'язок із нами",
         body: [
           "GUSAK LAB LLC",
-          "Ел. пошта: gusak.lab@gmail.com",
+          "Ел. пошта: contacts@gusaklab.com",
         ],
       },
     ],
