@@ -22,13 +22,13 @@ export const LANGUAGE_NAMES: Record<Locale, string> = {
 const PARTNERS = "https://policies.google.com/technologies/partner-sites";
 const GOOGLE = "https://policies.google.com/privacy";
 const REVENUECAT = "https://www.revenuecat.com/privacy";
-const EMAIL = "gusak.lab@gmail.com";
+const EMAIL = "contacts@gusaklab.com";
 
 export const POLICIES: Record<Locale, Policy> = {
   "en-US": {
     pageTitle: "Privacy Policy for The Puzzle Scroll",
     lastUpdatedLabel: "Last Updated:",
-    lastUpdatedValue: "December 7, 2026",
+    lastUpdatedValue: "December 30, 2026",
     sections: [
       {
         title: "1. Who We Are",
@@ -117,7 +117,7 @@ export const POLICIES: Record<Locale, Policy> = {
   uk: {
     pageTitle: "Політика конфіденційності The Puzzle Scroll",
     lastUpdatedLabel: "Оновлено:",
-    lastUpdatedValue: "7 грудня 2026 р.",
+    lastUpdatedValue: "30 грудня 2026 р.",
     sections: [
       {
         title: "1. Хто ми",
@@ -206,7 +206,7 @@ export const POLICIES: Record<Locale, Policy> = {
   "de-DE": {
     pageTitle: "Datenschutzerklärung für The Puzzle Scroll",
     lastUpdatedLabel: "Zuletzt aktualisiert:",
-    lastUpdatedValue: "7. Dezember 2026",
+    lastUpdatedValue: "30. Dezember 2026",
     sections: [
       {
         title: "1. Wer wir sind",
@@ -295,7 +295,7 @@ export const POLICIES: Record<Locale, Policy> = {
   "es-ES": {
     pageTitle: "Política de privacidad de The Puzzle Scroll",
     lastUpdatedLabel: "Última actualización:",
-    lastUpdatedValue: "7 de diciembre de 2026",
+    lastUpdatedValue: "30 de diciembre de 2026",
     sections: [
       {
         title: "1. Quiénes somos",
@@ -384,7 +384,7 @@ export const POLICIES: Record<Locale, Policy> = {
   "fr-FR": {
     pageTitle: "Politique de confidentialité de The Puzzle Scroll",
     lastUpdatedLabel: "Dernière mise à jour :",
-    lastUpdatedValue: "7 décembre 2026",
+    lastUpdatedValue: "30 décembre 2026",
     sections: [
       {
         title: "1. Qui sommes-nous",
@@ -473,7 +473,7 @@ export const POLICIES: Record<Locale, Policy> = {
   "nl-NL": {
     pageTitle: "Privacybeleid voor The Puzzle Scroll",
     lastUpdatedLabel: "Laatst bijgewerkt:",
-    lastUpdatedValue: "7 december 2026",
+    lastUpdatedValue: "30 december 2026",
     sections: [
       {
         title: "1. Wie wij zijn",
@@ -562,7 +562,7 @@ export const POLICIES: Record<Locale, Policy> = {
   "pt-PT": {
     pageTitle: "Política de Privacidade do The Puzzle Scroll",
     lastUpdatedLabel: "Última atualização:",
-    lastUpdatedValue: "7 de dezembro de 2026",
+    lastUpdatedValue: "30 de dezembro de 2026",
     sections: [
       {
         title: "1. Quem somos",
