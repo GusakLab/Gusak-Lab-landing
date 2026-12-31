@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy for LightKeeper</title>
+<style>
+:root { color-scheme: light dark; --ground: #fbf8f2; --text: #221f26; --soft: #6b6169; --line: #ddd3c4; --link: #8a4b10; }
+@media (prefers-color-scheme: dark) { :root { --ground: #151420; --text: #dbd9ff; --soft: #a89c94; --line: #3a3340; --link: #ffd97a; } }
+body { margin: 0; background: var(--ground); color: var(--text); font: 1rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 44rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 1.5rem; }
+h2 { font-size: 1.2rem; margin: 2.25rem 0 .5rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
+p, ul { margin: .75rem 0; } ul { padding-left: 1.25rem; } li { margin: .3rem 0; }
+a { color: var(--link); overflow-wrap: anywhere; }
+code { font-size: .92em; overflow-wrap: anywhere; }
+.wide { overflow-x: auto; } table { border-collapse: collapse; min-width: 34rem; font-size: .93rem; }
+th, td { text-align: left; vertical-align: top; padding: .55rem .75rem .55rem 0; border-bottom: 1px solid var(--line); }
+th { color: var(--soft); font-weight: 600; }
+</style>
+</head>
+<body>
+<main>
+<h1>Privacy policy for LightKeeper</h1>
+<p>Valid from: 31 December 2026</p>
+<p>This policy is about the game LightKeeper for Android phones, tablets and televisions (package name <code>com.gusaklab.lightkeeper</code>). It is published by Gusak lab, who is responsible for it. Contact for every question about privacy: <a href="mailto:contacts@gusaklab.com">contacts@gusaklab.com</a>.</p>
+<h2>In short</h2>
+<ul>
+<li>The game has no account, no advertising, no analytics and no purchases inside.</li>
+<li>The developer runs no server for it and receives no data from it.</li>
+<li>What the game remembers stays on your device.</li>
+<li>If you play alone or together on one screen, nothing about you leaves your device. The game only looks in your own Wi-Fi whether somebody nearby has opened a game.</li>
+<li>If you play with others over a network, the devices exchange what the common game needs. Over the internet, services of other companies help the devices find each other. They see the internet address (IP address) of your device.</li>
+</ul>
+<h2>What stays on your device</h2>
+<p>The game writes four small files into its own private folder:</p>
+<ul>
+<li><strong>Settings</strong>: volume, controls, display and similar options, your name in the game, the last address you joined, and what was chosen last on up to twelve gamepads or other controls (name, colour, weapon, armour). To recognise a gamepad the game uses the model and, if there is one, the serial number that the gamepad reports. This mark is not sent to anybody.</li>
+<li><strong>Lighthouse</strong>: what you have unlocked.</li>
+<li><strong>Battle</strong>: the one battle you can go on with.</li>
+<li><strong>Logbook</strong>: numbers about your last 50 battles.</li>
+</ul>
+<p>Other apps cannot read these files and the game does not back them up to the cloud. They are deleted when you uninstall the game or choose "Clear storage" in the Android settings.</p>
+<p>Your name in the game is a random one at first, for example "Amber Owl". You can change it. You do not have to use your real name, and we advise against it, because everybody in a common game sees it.</p>
+<h2>Playing in the same Wi-Fi</h2>
+<p>While the title page or "Join a game" is open, the game may look for open games in the same network. It sends a short question to the devices in this network. It says that somebody is looking for LightKeeper, and nothing about you.</p>
+<p>A device that has opened a game to others answers with the name of the player, the number of players, whether the battle is running, technical details of the connection and the version of the game.</p>
+<p>During a common game the devices exchange directly with each other:</p>
+<ul>
+<li>the names of the players, their colours, weapons and armour,</li>
+<li>what is needed for the battle, such as movements, hits, coins and what has been unlocked,</li>
+<li>the version of the game and the time that messages need.</li>
+</ul>
+<p>The devices see each other's IP addresses. This exchange is <strong>not encrypted</strong>. Somebody who can watch the network could read it. It contains no messages that you write, because the game has no chat, and no voice.</p>
+<h2>Playing over the internet</h2>
+<p>This happens only when somebody opens a game "On the internet" or types in a five-digit code to join. The game then uses services that do not belong to the developer:</p>
+<div class="wide"><table>
+<tr><th>Service</th><th>What for</th><th>What it receives</th></tr>
+<tr><td>Public message servers of shiftr.io, HiveMQ (hivemq.com) and EMQX (emqx.io), up to all three at the same time</td><td>With the code, two devices find each other there</td><td>Your IP address, a random name for this one connection, the time, and messages that are encrypted with a key made from the code. The messages contain the addresses of the device in the internet and in the home network and the version of the game. The connection itself is encrypted, too.</td></tr>
+<tr><td>Address servers of Google (stun.l.google.com), Cloudflare (stun.cloudflare.com) and, if one of these does not answer, Nextcloud (stun.nextcloud.com)</td><td>They tell a device under which address the internet sees it</td><td>Your IP address, the port, the time and a random number. This is not encrypted.</td></tr>
+</table></div>
+<p>The companies act under their own privacy policies and may be in countries outside your own, also outside the European Union. The game sends them no name and no other data about you. The developer cannot see, collect or delete what they store.</p>
+<ul>
+<li>shiftr.io: <a href="https://shiftr.io/legal/" rel="noopener">https://shiftr.io/legal/</a></li>
+<li>HiveMQ: <a href="https://www.hivemq.com/legal/privacy-policy/" rel="noopener">https://www.hivemq.com/legal/privacy-policy/</a></li>
+<li>EMQX: <a href="https://www.emqx.com/en/policy/privacy-policy" rel="noopener">https://www.emqx.com/en/policy/privacy-policy</a></li>
+<li>Google: <a href="https://policies.google.com/privacy" rel="noopener">https://policies.google.com/privacy</a></li>
+<li>Cloudflare: <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">https://www.cloudflare.com/privacypolicy/</a></li>
+<li>Nextcloud: <a href="https://nextcloud.com/privacy/" rel="noopener">https://nextcloud.com/privacy/</a></li>
+</ul>
+<p>After that the devices are connected <strong>directly with each other</strong>, as in the same Wi-Fi: the same data goes over the internet, not encrypted, and the devices of the other players learn your IP address. An IP address can show roughly where somebody lives and which internet provider they use. So give the code only to people you trust. A code is valid as long as the game is open, and it is a new one the next time.</p>
+<p>So that friends can come in, the game may ask your router to open one port for this game. The router shows it under the name "LightKeeper". The game closes it when you close the game to the internet. If the device is switched off before that, most routers close it by themselves after at most two hours.</p>
+<p>When you leave the game for another app to send somebody the code, the connection is kept open in the background for up to five minutes.</p>
+<h2>Copied text</h2>
+<p>When "Join a game" is open, the game looks whether the text you copied last contains a five-digit code, and offers it. The text is read on your device only. It is not stored and not sent. When you share a code, Android shows its own list of apps. The game gives the app you choose one sentence with the code.</p>
+<h2>Permissions on Android</h2>
+<ul>
+<li><strong>Internet</strong>: for common games in a network. Without a common game nothing is sent, except for the search in the same Wi-Fi described above.</li>
+<li><strong>Wi-Fi multicast</strong>: to hear answers of other devices in the same Wi-Fi.</li>
+<li><strong>Vibration</strong>: a short vibration of the phone in battle, which can be switched off.</li>
+</ul>
+<p>The game does not ask for location, contacts, camera, microphone, storage, or notifications and does not use the advertising ID.</p>
+<h2>Google Play</h2>
+<p>If you get the game from Google Play, Google processes data about the installation and the payment, and gives the developer statistics and technical reports about crashes, if you have allowed that on your device. The privacy policy of Google applies: <a href="https://policies.google.com/privacy" rel="noopener">https://policies.google.com/privacy</a></p>
+<h2>Children</h2>
+<p>The game is not directed at children under 13. The developer does not knowingly collect data from children, or from anybody else.</p>
+<h2>Your rights</h2>
+<p>Depending on where you live, you have the right to know which data about you is stored, and to have it corrected or deleted, and to complain to a data protection authority. The developer stores none about players of the game, so there is nothing to hand out or to delete, except for emails that you write to the address above. They are used only for the answer and deleted when they are no longer needed. What the game stores on your device you delete yourself, as described above.</p>
+<h2>Changes</h2>
+<p>If the game begins to handle data differently, this page changes before that version is released, and the date at the top with it.</p>
+</main>
+</body>
+</html>

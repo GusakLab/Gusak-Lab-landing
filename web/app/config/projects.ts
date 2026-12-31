@@ -329,6 +329,7 @@ export const PROJECTS: Project[] = [
     ],
     glow: "255 190 84",
     sky: ["#120D1C", "#6A3A16"],
+    privacyPolicy: "/lightkeeper-privacy.html",
   },
   {
     slug: "muur",
